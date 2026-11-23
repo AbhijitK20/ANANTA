@@ -408,13 +408,13 @@ export const generatedImages: GeneratedImage[] = [
   {
     "key": "commons-67",
     "file": "File:KalaGhoda, Fort,Mumbai - panoramio (105).jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Udaykumar PR / CC BY 3.0",
     "query": "Mumbai Fort Kala Ghoda"
   },
   {
     "key": "commons-68",
     "file": "File:Mumbai, India, Indian family on the beach, Chowpatty Beach.jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0",
     "query": "Girgaon Chowpatty Mumbai"
   },
   {
