@@ -282,43 +282,43 @@ export const generatedImages: GeneratedImage[] = [
   {
     "key": "commons-46",
     "file": "File:Colaba Causeway,Mumbai - panoramio (1).jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Udaykumar PR / CC BY 3.0",
     "query": "Mumbai Colaba Causeway"
   },
   {
     "key": "commons-47",
     "file": "File:Marine Drive Mumbai 2.jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Gannu03 / CC BY-SA 4.0",
     "query": "Marine Drive Mumbai"
   },
   {
     "key": "commons-48",
     "file": "File:Taj Hotel Mumbai Marine Drive Photo by Chirag Lad.jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Chiragslad / CC0",
     "query": "Marine Drive Mumbai"
   },
   {
     "key": "commons-49",
     "file": "File:Girgaum Chowpatty Beach.jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "AroundTheGlobe / CC BY-SA 3.0",
     "query": "Girgaon Chowpatty Mumbai"
   },
   {
     "key": "commons-50",
     "file": "File:Chowpatti Beach (Girgaum Chowpatty).jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Jorge Láscar / CC BY 2.0",
     "query": "Girgaon Chowpatty Mumbai"
   },
   {
     "key": "commons-51",
     "file": "File:KalaGhoda, Fort,Mumbai - panoramio (34).jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Udaykumar PR / CC BY 3.0",
     "query": "Mumbai Fort Kala Ghoda"
   },
   {
     "key": "commons-52",
     "file": "File:KalaGhoda, Fort,Mumbai - panoramio (78).jpg",
-    "credit": "Wikimedia Commons contributor",
+    "credit": "Udaykumar PR / CC BY 3.0",
     "query": "Mumbai Fort Kala Ghoda"
   },
   {
